@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#0F172A"
+    tools:context=".MainActivity">
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@android:drawable/ic_menu_compass"
+        android:backgroundTint="#38BDF8"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ohm's Law Solver"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#F8FAFC"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="V = R × I"
+        android:textSize="16sp"
+        android:textColor="#94A3B8"
+        android:layout_marginBottom="40dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1E293B"
+        android:padding="20dp"
+        android:elevation="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RESISTÊNCIA"
+            android:textColor="#38BDF8"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_resistencia"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="0.0 Ω"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#334155"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B"
+            android:paddingStart="12dp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CORRENTE"
+            android:textColor="#38BDF8"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_corrente"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="0.0 A"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#334155"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B"
+            android:paddingStart="12dp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btn_calcular"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CALCULAR VOLTAGEM"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A"
+            android:backgroundTint="#38BDF8"
+            app:cornerRadius="4dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_resultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0.00 V"
+        android:textSize="42sp"
+        android:fontFamily="sans-serif-thin"
+        android:textAlignment="center"
+        android:layout_marginTop="40dp"
+        android:textColor="#38BDF8"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="POTENCIAL ELÉTRICO"
+        android:textSize="12sp"
+        android:textColor="#64748B"/>
+
+</LinearLayout>
